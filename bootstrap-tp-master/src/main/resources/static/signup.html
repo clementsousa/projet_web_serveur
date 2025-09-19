@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S'inscrire</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link href="./loginStyle.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js" defer></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" defer></script>
+
+</head>
+
+<body class="text-center">
+    <form class="form-signin" method="post">
+        <img class="mb-4" src="pics/signup.svg" alt="" width="72" height="72">
+
+        <h1 class="h3 mb-3 font-weight-normal">S'inscrire</h1>
+
+        <label for="firstname" class="sr-only">Entrez votre prénom</label>
+        <input type="text" name="firstname" id="firstname" class="form-control" placeholder="Jean" required autofocus>
+
+        <label for="lastname" class="sr-only">Entrez votre nom</label>
+        <input type="text" name="lastname" id="lastname" class="form-control" placeholder="Dupont" required>
+
+        <label for="email" class="sr-only">Entrez votre e-mail</label>
+        <input type="email" name="email" id="email" class="form-control" placeholder="jean.dupont@uca.fr" required>
+    
+        <label for="username" class="sr-only">Entrez votre pseudonyme</label>
+        <input type="text" name="username" id="username" class="form-control" placeholder="Duduponpont" required>
+
+        <label for="password" class="sr-only">Entrez votre mot de passe</label>
+        <input type="password" name="password" id="password" class="form-control" placeholder="*******" required>
+
+        <button class="btn btn-lg btn-primary btn-block" type="submit">S'inscrire</button>
+        <a href="/login">Déjà un compte ? Connectez-vous ! </a>
+    </form>
+</body>
+
+</html>
